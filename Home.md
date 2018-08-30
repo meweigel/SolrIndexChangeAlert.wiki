@@ -8,6 +8,6 @@ When something is added/removed/changed to the Solr indexes, a message is sent t
 
 ![](https://github.com/meweigel/SolrIndexChangeAlert/blob/master/Screenshot1.png?raw=true)
 
-Chart.js plot of real-time Solr data from Fusion 3.
+ Solr Index Change Alert Web application Chart.js plot of real-time Solr data from Fusion 3.
 
 ![](https://github.com/meweigel/SolrIndexChangeAlert/blob/master/Screenshot2.png)
