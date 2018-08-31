@@ -15,6 +15,3 @@ When something is added/removed/changed to the Solr indexes, a message is sent t
 ![](https://github.com/meweigel/SolrIndexChangeAlert/blob/master/Screenshot2.png?raw=true)
 
 
- Another Solr Index Change Alert Web application Chart.js plot of real-time Solr data from Fusion 3.
-
-![](https://github.com/meweigel/SolrIndexChangeAlert/blob/master/Screenshot3.png)
